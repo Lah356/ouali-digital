@@ -1,0 +1,75 @@
+{
+  "Navbar": {
+    "home": "홈",
+    "services": "서비스",
+    "projects": "프로젝트",
+    "about": "회사 소개",
+    "pricing": "가격",
+    "contact": "문의",
+    "talk": "상담하기",
+    "toggle": "메뉴 열기 또는 닫기"
+  },
+  "Hero": {
+    "badge": "크리에이티브 디지털 에이전시",
+    "heading": "아이디어를 현실로,",
+    "highlight": "디지털 경험으로.",
+    "description": "창의적인 디자인, 현대 기술, 혁신적인 디지털 솔루션을 결합해 기업의 미래를 만들어 갑니다.",
+    "start": "프로젝트 시작",
+    "work": "작업 사례 보기",
+    "design": "그래픽 디자인",
+    "web": "웹 개발",
+    "software": "소프트웨어 솔루션",
+    "explore": "서비스 살펴보기"
+  },
+  "Services": {
+    "badge": "전문 서비스",
+    "heading": "비즈니스 성장을",
+    "highlight": "이끄는 솔루션.",
+    "description": "창의성과 기술을 결합하여 현대적인 디지털 솔루션을 제공합니다.",
+    "button": "프로젝트 상담하기",
+    "items": {
+      "design": {
+        "title": "그래픽 디자인",
+        "description": "브랜드 아이덴티티, 로고 및 인쇄 디자인.",
+        "tag0": "브랜딩",
+        "tag1": "로고",
+        "tag2": "인쇄"
+      },
+      "web": {
+        "title": "웹 개발",
+        "description": "현대적이고 반응형인 고성능 웹사이트.",
+        "tag0": "Next.js",
+        "tag1": "React",
+        "tag2": "전자상거래"
+      },
+      "app": {
+        "title": "앱 개발",
+        "description": "직관적인 모바일 애플리케이션.",
+        "tag0": "Android",
+        "tag1": "React Native",
+        "tag2": "모바일 UI"
+      },
+      "software": {
+        "title": "소프트웨어 솔루션",
+        "description": "맞춤형 소프트웨어 및 비즈니스 관리 도구.",
+        "tag0": "재고",
+        "tag1": "대시보드",
+        "tag2": "데이터베이스"
+      },
+      "products": {
+        "title": "디지털 제품",
+        "description": "전문 템플릿과 다운로드 가능한 디지털 자료.",
+        "tag0": "템플릿",
+        "tag1": "PNG",
+        "tag2": "디지털 자료"
+      },
+      "support": {
+        "title": "기술 지원",
+        "description": "웹사이트 유지보수 및 성능 최적화.",
+        "tag0": "유지보수",
+        "tag1": "성능",
+        "tag2": "지원"
+      }
+    }
+  }
+}

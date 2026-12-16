@@ -1,0 +1,75 @@
+{
+  "Navbar": {
+    "home": "Accueil",
+    "services": "Services",
+    "projects": "Projets",
+    "about": "À propos",
+    "pricing": "Tarifs",
+    "contact": "Contact",
+    "talk": "Discutons",
+    "toggle": "Afficher ou masquer le menu"
+  },
+  "Hero": {
+    "badge": "AGENCE DIGITALE CRÉATIVE",
+    "heading": "Nous transformons vos idées en",
+    "highlight": "expériences numériques.",
+    "description": "Nous associons design créatif, technologies modernes et solutions numériques innovantes pour aider les entreprises à construire leur avenir.",
+    "start": "Démarrer un projet",
+    "work": "Découvrir nos réalisations",
+    "design": "DESIGN GRAPHIQUE",
+    "web": "DÉVELOPPEMENT WEB",
+    "software": "SOLUTIONS LOGICIELLES",
+    "explore": "Découvrir les services"
+  },
+  "Services": {
+    "badge": "NOTRE EXPERTISE",
+    "heading": "Des solutions qui",
+    "highlight": "stimulent votre croissance.",
+    "description": "Nous associons créativité et technologie pour accompagner les entreprises modernes.",
+    "button": "Discutons de votre projet",
+    "items": {
+      "design": {
+        "title": "Design graphique",
+        "description": "Identités visuelles, logos professionnels et créations pour impression.",
+        "tag0": "Identité visuelle",
+        "tag1": "Logo",
+        "tag2": "Impression"
+      },
+      "web": {
+        "title": "Développement web",
+        "description": "Sites web modernes, réactifs et performants.",
+        "tag0": "Next.js",
+        "tag1": "React",
+        "tag2": "E-commerce"
+      },
+      "app": {
+        "title": "Développement mobile",
+        "description": "Applications mobiles modernes et intuitives.",
+        "tag0": "Android",
+        "tag1": "React Native",
+        "tag2": "Interface mobile"
+      },
+      "software": {
+        "title": "Solutions logicielles",
+        "description": "Logiciels personnalisés et outils de gestion.",
+        "tag0": "Stock",
+        "tag1": "Tableau de bord",
+        "tag2": "Base de données"
+      },
+      "products": {
+        "title": "Produits numériques",
+        "description": "Modèles professionnels et ressources numériques.",
+        "tag0": "Modèles",
+        "tag1": "PNG",
+        "tag2": "Ressources"
+      },
+      "support": {
+        "title": "Support technique",
+        "description": "Maintenance des sites et optimisation des performances.",
+        "tag0": "Maintenance",
+        "tag1": "Performance",
+        "tag2": "Assistance"
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "Navbar": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "Projects",
+    "about": "About",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "talk": "Let’s Talk",
+    "toggle": "Toggle navigation"
+  },
+  "Hero": {
+    "badge": "CREATIVE DIGITAL AGENCY",
+    "heading": "We turn ideas into",
+    "highlight": "digital experiences.",
+    "description": "We combine creative design, modern technology and innovative digital solutions to help businesses build their future.",
+    "start": "Start a Project",
+    "work": "Explore Our Work",
+    "design": "GRAPHIC DESIGN",
+    "web": "WEB DEVELOPMENT",
+    "software": "SOFTWARE SOLUTIONS",
+    "explore": "Explore services"
+  },
+  "Services": {
+    "badge": "OUR EXPERTISE",
+    "heading": "Solutions that",
+    "highlight": "drive growth.",
+    "description": "Combining creativity and technology to deliver digital solutions for modern businesses.",
+    "button": "Discuss your project",
+    "items": {
+      "design": {
+        "title": "Graphic Design",
+        "description": "Creative visual identities, professional logos and print-ready designs.",
+        "tag0": "Branding",
+        "tag1": "Logo Design",
+        "tag2": "Print Design"
+      },
+      "web": {
+        "title": "Web Development",
+        "description": "Modern, responsive and high-performance websites.",
+        "tag0": "Next.js",
+        "tag1": "React",
+        "tag2": "E-commerce"
+      },
+      "app": {
+        "title": "App Development",
+        "description": "Modern mobile applications with intuitive interfaces.",
+        "tag0": "Android",
+        "tag1": "React Native",
+        "tag2": "Mobile UI"
+      },
+      "software": {
+        "title": "Software Solutions",
+        "description": "Custom software and business management tools.",
+        "tag0": "Inventory",
+        "tag1": "Dashboard",
+        "tag2": "Database"
+      },
+      "products": {
+        "title": "Digital Products",
+        "description": "Professional templates and downloadable digital resources.",
+        "tag0": "Templates",
+        "tag1": "PNG",
+        "tag2": "Digital Assets"
+      },
+      "support": {
+        "title": "Technical Support",
+        "description": "Website maintenance and performance optimization.",
+        "tag0": "Maintenance",
+        "tag1": "Performance",
+        "tag2": "Support"
+      }
+    }
+  }
+}

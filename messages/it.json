@@ -1,0 +1,75 @@
+{
+  "Navbar": {
+    "home": "Home",
+    "services": "Servizi",
+    "projects": "Progetti",
+    "about": "Chi siamo",
+    "pricing": "Prezzi",
+    "contact": "Contatti",
+    "talk": "Parliamone",
+    "toggle": "Apri o chiudi il menu"
+  },
+  "Hero": {
+    "badge": "AGENZIA DIGITALE CREATIVA",
+    "heading": "Trasformiamo le idee in",
+    "highlight": "esperienze digitali.",
+    "description": "Uniamo design creativo, tecnologie moderne e soluzioni digitali innovative per aiutare le aziende a costruire il loro futuro.",
+    "start": "Avvia un progetto",
+    "work": "Scopri i nostri lavori",
+    "design": "GRAPHIC DESIGN",
+    "web": "SVILUPPO WEB",
+    "software": "SOLUZIONI SOFTWARE",
+    "explore": "Scopri i servizi"
+  },
+  "Services": {
+    "badge": "LE NOSTRE COMPETENZE",
+    "heading": "Soluzioni che",
+    "highlight": "favoriscono la crescita.",
+    "description": "Uniamo creatività e tecnologia per le aziende moderne.",
+    "button": "Parliamo del tuo progetto",
+    "items": {
+      "design": {
+        "title": "Design grafico",
+        "description": "Identità visive, loghi e design professionale.",
+        "tag0": "Branding",
+        "tag1": "Logo",
+        "tag2": "Stampa"
+      },
+      "web": {
+        "title": "Sviluppo web",
+        "description": "Siti web moderni, responsive e performanti.",
+        "tag0": "Next.js",
+        "tag1": "React",
+        "tag2": "E-commerce"
+      },
+      "app": {
+        "title": "Sviluppo app",
+        "description": "Applicazioni mobili moderne e intuitive.",
+        "tag0": "Android",
+        "tag1": "React Native",
+        "tag2": "Interfaccia mobile"
+      },
+      "software": {
+        "title": "Soluzioni software",
+        "description": "Software personalizzato per la gestione aziendale.",
+        "tag0": "Inventario",
+        "tag1": "Dashboard",
+        "tag2": "Database"
+      },
+      "products": {
+        "title": "Prodotti digitali",
+        "description": "Modelli professionali e risorse digitali.",
+        "tag0": "Modelli",
+        "tag1": "PNG",
+        "tag2": "Risorse"
+      },
+      "support": {
+        "title": "Supporto tecnico",
+        "description": "Manutenzione e ottimizzazione dei siti web.",
+        "tag0": "Manutenzione",
+        "tag1": "Prestazioni",
+        "tag2": "Supporto"
+      }
+    }
+  }
+}

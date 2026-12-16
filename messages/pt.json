@@ -1,0 +1,75 @@
+{
+  "Navbar": {
+    "home": "Início",
+    "services": "Serviços",
+    "projects": "Projetos",
+    "about": "Sobre nós",
+    "pricing": "Preços",
+    "contact": "Contato",
+    "talk": "Vamos conversar",
+    "toggle": "Abrir ou fechar o menu"
+  },
+  "Hero": {
+    "badge": "AGÊNCIA DIGITAL CRIATIVA",
+    "heading": "Transformamos ideias em",
+    "highlight": "experiências digitais.",
+    "description": "Combinamos design criativo, tecnologia moderna e soluções digitais inovadoras para ajudar empresas a construir seu futuro.",
+    "start": "Iniciar um projeto",
+    "work": "Conhecer nossos trabalhos",
+    "design": "DESIGN GRÁFICO",
+    "web": "DESENVOLVIMENTO WEB",
+    "software": "SOLUÇÕES DE SOFTWARE",
+    "explore": "Conhecer os serviços"
+  },
+  "Services": {
+    "badge": "NOSSA ESPECIALIDADE",
+    "heading": "Soluções que",
+    "highlight": "impulsionam o crescimento.",
+    "description": "Combinamos criatividade e tecnologia para empresas modernas.",
+    "button": "Vamos falar sobre seu projeto",
+    "items": {
+      "design": {
+        "title": "Design gráfico",
+        "description": "Identidades visuais, logotipos e designs profissionais.",
+        "tag0": "Marca",
+        "tag1": "Logotipo",
+        "tag2": "Impressão"
+      },
+      "web": {
+        "title": "Desenvolvimento web",
+        "description": "Sites modernos, responsivos e de alto desempenho.",
+        "tag0": "Next.js",
+        "tag1": "React",
+        "tag2": "E-commerce"
+      },
+      "app": {
+        "title": "Desenvolvimento de aplicativos",
+        "description": "Aplicativos móveis modernos e intuitivos.",
+        "tag0": "Android",
+        "tag1": "React Native",
+        "tag2": "Interface móvel"
+      },
+      "software": {
+        "title": "Soluções de software",
+        "description": "Software personalizado para gestão empresarial.",
+        "tag0": "Estoque",
+        "tag1": "Painel",
+        "tag2": "Banco de dados"
+      },
+      "products": {
+        "title": "Produtos digitais",
+        "description": "Modelos profissionais e recursos digitais.",
+        "tag0": "Modelos",
+        "tag1": "PNG",
+        "tag2": "Recursos"
+      },
+      "support": {
+        "title": "Suporte técnico",
+        "description": "Manutenção e otimização de sites.",
+        "tag0": "Manutenção",
+        "tag1": "Desempenho",
+        "tag2": "Suporte"
+      }
+    }
+  }
+}

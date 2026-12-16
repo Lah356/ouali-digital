@@ -1,0 +1,75 @@
+{
+  "Navbar": {
+    "home": "Ana Sayfa",
+    "services": "Hizmetler",
+    "projects": "Projeler",
+    "about": "Hakkımızda",
+    "pricing": "Fiyatlar",
+    "contact": "İletişim",
+    "talk": "Konuşalım",
+    "toggle": "Menüyü aç veya kapat"
+  },
+  "Hero": {
+    "badge": "YARATICI DİJİTAL AJANS",
+    "heading": "Fikirleri dönüştürüyoruz:",
+    "highlight": "dijital deneyimlere.",
+    "description": "İşletmelerin geleceklerini inşa etmelerine yardımcı olmak için yaratıcı tasarım, modern teknoloji ve yenilikçi dijital çözümleri bir araya getiriyoruz.",
+    "start": "Proje Başlat",
+    "work": "Çalışmalarımızı Keşfet",
+    "design": "GRAFİK TASARIM",
+    "web": "WEB GELİŞTİRME",
+    "software": "YAZILIM ÇÖZÜMLERİ",
+    "explore": "Hizmetleri Keşfet"
+  },
+  "Services": {
+    "badge": "UZMANLIĞIMIZ",
+    "heading": "Büyümeyi destekleyen",
+    "highlight": "dijital çözümler.",
+    "description": "Modern işletmeler için yaratıcılığı ve teknolojiyi birleştiriyoruz.",
+    "button": "Projenizi konuşalım",
+    "items": {
+      "design": {
+        "title": "Grafik Tasarım",
+        "description": "Profesyonel logolar, marka kimliği ve baskı tasarımları.",
+        "tag0": "Marka",
+        "tag1": "Logo",
+        "tag2": "Baskı"
+      },
+      "web": {
+        "title": "Web Geliştirme",
+        "description": "Modern, duyarlı ve yüksek performanslı web siteleri.",
+        "tag0": "Next.js",
+        "tag1": "React",
+        "tag2": "E-ticaret"
+      },
+      "app": {
+        "title": "Uygulama Geliştirme",
+        "description": "Modern ve kullanıcı dostu mobil uygulamalar.",
+        "tag0": "Android",
+        "tag1": "React Native",
+        "tag2": "Mobil arayüz"
+      },
+      "software": {
+        "title": "Yazılım Çözümleri",
+        "description": "Özel yazılımlar ve işletme yönetim araçları.",
+        "tag0": "Stok",
+        "tag1": "Kontrol paneli",
+        "tag2": "Veritabanı"
+      },
+      "products": {
+        "title": "Dijital Ürünler",
+        "description": "Profesyonel şablonlar ve dijital kaynaklar.",
+        "tag0": "Şablonlar",
+        "tag1": "PNG",
+        "tag2": "Dijital kaynaklar"
+      },
+      "support": {
+        "title": "Teknik Destek",
+        "description": "Web sitesi bakımı ve performans optimizasyonu.",
+        "tag0": "Bakım",
+        "tag1": "Performans",
+        "tag2": "Destek"
+      }
+    }
+  }
+}

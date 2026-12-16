@@ -1,0 +1,75 @@
+{
+  "Navbar": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "projects": "Proyectos",
+    "about": "Nosotros",
+    "pricing": "Precios",
+    "contact": "Contacto",
+    "talk": "Hablemos",
+    "toggle": "Abrir o cerrar el menú"
+  },
+  "Hero": {
+    "badge": "AGENCIA DIGITAL CREATIVA",
+    "heading": "Transformamos ideas en",
+    "highlight": "experiencias digitales.",
+    "description": "Combinamos diseño creativo, tecnología moderna y soluciones digitales innovadoras para ayudar a las empresas a construir su futuro.",
+    "start": "Iniciar un proyecto",
+    "work": "Explorar nuestro trabajo",
+    "design": "DISEÑO GRÁFICO",
+    "web": "DESARROLLO WEB",
+    "software": "SOLUCIONES DE SOFTWARE",
+    "explore": "Explorar servicios"
+  },
+  "Services": {
+    "badge": "NUESTRA EXPERIENCIA",
+    "heading": "Soluciones que",
+    "highlight": "impulsan tu crecimiento.",
+    "description": "Combinamos creatividad y tecnología para ofrecer soluciones digitales.",
+    "button": "Hablemos de tu proyecto",
+    "items": {
+      "design": {
+        "title": "Diseño gráfico",
+        "description": "Identidades visuales, logotipos y diseños profesionales.",
+        "tag0": "Marca",
+        "tag1": "Logotipos",
+        "tag2": "Impresión"
+      },
+      "web": {
+        "title": "Desarrollo web",
+        "description": "Sitios web modernos, adaptables y de alto rendimiento.",
+        "tag0": "Next.js",
+        "tag1": "React",
+        "tag2": "Comercio electrónico"
+      },
+      "app": {
+        "title": "Desarrollo de aplicaciones",
+        "description": "Aplicaciones móviles modernas e intuitivas.",
+        "tag0": "Android",
+        "tag1": "React Native",
+        "tag2": "Interfaz móvil"
+      },
+      "software": {
+        "title": "Soluciones de software",
+        "description": "Software personalizado para gestionar negocios.",
+        "tag0": "Inventario",
+        "tag1": "Panel",
+        "tag2": "Base de datos"
+      },
+      "products": {
+        "title": "Productos digitales",
+        "description": "Plantillas profesionales y recursos digitales.",
+        "tag0": "Plantillas",
+        "tag1": "PNG",
+        "tag2": "Recursos"
+      },
+      "support": {
+        "title": "Soporte técnico",
+        "description": "Mantenimiento y optimización de sitios web.",
+        "tag0": "Mantenimiento",
+        "tag1": "Rendimiento",
+        "tag2": "Soporte"
+      }
+    }
+  }
+}

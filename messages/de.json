@@ -1,0 +1,75 @@
+{
+  "Navbar": {
+    "home": "Startseite",
+    "services": "Leistungen",
+    "projects": "Projekte",
+    "about": "Über uns",
+    "pricing": "Preise",
+    "contact": "Kontakt",
+    "talk": "Kontakt aufnehmen",
+    "toggle": "Menü öffnen oder schließen"
+  },
+  "Hero": {
+    "badge": "KREATIVE DIGITALAGENTUR",
+    "heading": "Wir verwandeln Ideen in",
+    "highlight": "digitale Erlebnisse.",
+    "description": "Wir verbinden kreatives Design, moderne Technologie und innovative digitale Lösungen, um Unternehmen bei der Gestaltung ihrer Zukunft zu unterstützen.",
+    "start": "Projekt starten",
+    "work": "Unsere Arbeiten entdecken",
+    "design": "GRAFIKDESIGN",
+    "web": "WEBENTWICKLUNG",
+    "software": "SOFTWARELÖSUNGEN",
+    "explore": "Leistungen entdecken"
+  },
+  "Services": {
+    "badge": "UNSERE EXPERTISE",
+    "heading": "Lösungen, die",
+    "highlight": "Wachstum fördern.",
+    "description": "Wir verbinden Kreativität und Technologie für moderne Unternehmen.",
+    "button": "Besprechen Sie Ihr Projekt",
+    "items": {
+      "design": {
+        "title": "Grafikdesign",
+        "description": "Professionelle Logos, Markenidentitäten und Druckdesigns.",
+        "tag0": "Branding",
+        "tag1": "Logodesign",
+        "tag2": "Druckdesign"
+      },
+      "web": {
+        "title": "Webentwicklung",
+        "description": "Moderne, responsive und leistungsstarke Webseiten.",
+        "tag0": "Next.js",
+        "tag1": "React",
+        "tag2": "E-Commerce"
+      },
+      "app": {
+        "title": "App-Entwicklung",
+        "description": "Moderne mobile Apps mit intuitiven Oberflächen.",
+        "tag0": "Android",
+        "tag1": "React Native",
+        "tag2": "Mobile UI"
+      },
+      "software": {
+        "title": "Softwarelösungen",
+        "description": "Individuelle Software und digitale Geschäftslösungen.",
+        "tag0": "Inventar",
+        "tag1": "Dashboard",
+        "tag2": "Datenbank"
+      },
+      "products": {
+        "title": "Digitale Produkte",
+        "description": "Professionelle Vorlagen und digitale Ressourcen.",
+        "tag0": "Vorlagen",
+        "tag1": "PNG",
+        "tag2": "Ressourcen"
+      },
+      "support": {
+        "title": "Technischer Support",
+        "description": "Webseitenwartung und Leistungsoptimierung.",
+        "tag0": "Wartung",
+        "tag1": "Leistung",
+        "tag2": "Support"
+      }
+    }
+  }
+}

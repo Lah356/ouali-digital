@@ -1,0 +1,75 @@
+{
+  "Navbar": {
+    "home": "首页",
+    "services": "服务",
+    "projects": "项目",
+    "about": "关于我们",
+    "pricing": "价格",
+    "contact": "联系我们",
+    "talk": "与我们交流",
+    "toggle": "打开或关闭菜单"
+  },
+  "Hero": {
+    "badge": "创意数字服务机构",
+    "heading": "我们将创意转化为",
+    "highlight": "数字体验。",
+    "description": "我们融合创意设计、现代技术与创新数字解决方案，助力企业构建未来。",
+    "start": "开启项目",
+    "work": "探索我们的作品",
+    "design": "平面设计",
+    "web": "网站开发",
+    "software": "软件解决方案",
+    "explore": "探索服务"
+  },
+  "Services": {
+    "badge": "我们的专业服务",
+    "heading": "数字解决方案",
+    "highlight": "助力业务增长。",
+    "description": "我们将创意与技术相结合，为现代企业提供数字解决方案。",
+    "button": "讨论您的项目",
+    "items": {
+      "design": {
+        "title": "平面设计",
+        "description": "专业品牌视觉、标志及印刷设计。",
+        "tag0": "品牌设计",
+        "tag1": "标志设计",
+        "tag2": "印刷设计"
+      },
+      "web": {
+        "title": "网站开发",
+        "description": "现代化、高性能响应式网站。",
+        "tag0": "Next.js",
+        "tag1": "React",
+        "tag2": "电子商务"
+      },
+      "app": {
+        "title": "应用开发",
+        "description": "现代化且易于使用的移动应用程序。",
+        "tag0": "Android",
+        "tag1": "React Native",
+        "tag2": "移动界面"
+      },
+      "software": {
+        "title": "软件解决方案",
+        "description": "定制软件和企业管理工具。",
+        "tag0": "库存",
+        "tag1": "管理面板",
+        "tag2": "数据库"
+      },
+      "products": {
+        "title": "数字产品",
+        "description": "专业模板和可下载的数字资源。",
+        "tag0": "模板",
+        "tag1": "PNG",
+        "tag2": "数字资源"
+      },
+      "support": {
+        "title": "技术支持",
+        "description": "网站维护与性能优化。",
+        "tag0": "维护",
+        "tag1": "性能",
+        "tag2": "支持"
+      }
+    }
+  }
+}
