@@ -36,8 +36,9 @@ yarn-error.log*
 /OualiStage001/
 /release/
 
-# vercel
+# Local hosting state
 .vercel
+.netlify/
 
 # typescript
 *.tsbuildinfo
