@@ -1,4 +1,6 @@
+import { useTranslations } from "next-intl";
 import Image from "next/image";
+import { Link } from "@/i18n/navigation";
 import {
   ArrowUpRight,
   ArrowUp,
@@ -7,50 +9,53 @@ import {
 } from "lucide-react";
 
 const companyLinks = [
-  { name: "Home", href: "#home" },
-  { name: "About Us", href: "#about" },
-  { name: "Projects", href: "#projects" },
-  { name: "Pricing", href: "#pricing" },
-  { name: "Contact", href: "#contact" },
+  { name: "home", href: "#home" },
+  { name: "about", href: "#about" },
+  { name: "projects", href: "#projects" },
+  { name: "pricing", href: "#pricing" },
+  { name: "faq", href: "#faq" },
+  { name: "contact", href: "#contact" },
 ];
 
 const serviceLinks = [
-  "Graphic Design",
-  "Web Development",
-  "App Development",
-  "Software Solutions",
-  "Digital Products",
-  "Technical Support",
+  "Services.items.design.title",
+  "Services.items.web.title",
+  "Services.items.app.title",
+  "Services.items.software.title",
+  "Services.items.products.title",
+  "Services.items.support.title",
 ];
 
 export default function Footer() {
+  const t = useTranslations();
+
   return (
-    <footer className="border-t border-white/10 bg-[#070911] px-6 pt-16">
+    <footer className="border-t border-white/10 bg-[#070911] px-4 pt-12 sm:px-6 sm:pt-16">
 
       <div className="mx-auto max-w-7xl">
 
         {/* Call To Action */}
 
-        <div className="mb-16 flex flex-col items-start justify-between gap-8 rounded-3xl border border-violet-500/20 bg-violet-500/5 p-8 md:flex-row md:items-center md:p-12">
+        <div className="mb-16 flex flex-col items-start justify-between gap-8 rounded-3xl border border-violet-500/20 bg-violet-500/5 p-5 sm:p-8 md:flex-row md:items-center md:p-12">
 
           <div>
             <h2 className="text-3xl font-bold text-white md:text-5xl">
-              Ready to build something{" "}
+              {t("Footer.heading")}{" "}
               <span className="text-violet-500">
-                great?
+                {t("Footer.highlight")}
               </span>
             </h2>
 
             <p className="mt-4 text-gray-400">
-              Let's turn your ideas into reality.
+              {t("Footer.intro")}
             </p>
           </div>
 
           <a
             href="#contact"
-            className="flex shrink-0 items-center gap-3 rounded-full bg-violet-600 px-8 py-4 font-semibold text-white transition hover:bg-violet-500"
+            className="flex max-w-full shrink-0 items-center justify-center gap-3 rounded-full bg-violet-600 px-5 sm:px-8 py-4 font-semibold text-white transition hover:bg-violet-500"
           >
-            Let's Talk
+            {t("Navbar.talk")}
             <ArrowUpRight size={20} />
           </a>
 
@@ -75,13 +80,11 @@ export default function Footer() {
             </a>
 
             <p className="mt-6 text-sm leading-relaxed text-gray-400">
-              An independent digital agency project
-              focused on creative design, web development
-              and innovative digital solutions.
+              {t("Footer.brand")}
             </p>
 
             <p className="mt-5 font-semibold text-violet-400">
-              Design. Develop. Innovate.
+              {t("Footer.slogan")}
             </p>
 
           </div>
@@ -91,7 +94,7 @@ export default function Footer() {
           <div>
 
             <h3 className="mb-6 text-lg font-bold text-white">
-              Company
+              {t("Footer.company")}
             </h3>
 
             <ul className="space-y-4">
@@ -102,7 +105,7 @@ export default function Footer() {
                     href={link.href}
                     className="text-sm text-gray-400 transition hover:text-violet-400"
                   >
-                    {link.name}
+                    {t("Navbar." + link.name)}
                   </a>
                 </li>
               ))}
@@ -116,7 +119,7 @@ export default function Footer() {
           <div>
 
             <h3 className="mb-6 text-lg font-bold text-white">
-              Services
+              {t("Navbar.services")}
             </h3>
 
             <ul className="space-y-4">
@@ -127,7 +130,7 @@ export default function Footer() {
                     href="#services"
                     className="text-sm text-gray-400 transition hover:text-violet-400"
                   >
-                    {service}
+                    {t(service)}
                   </a>
                 </li>
               ))}
@@ -141,7 +144,7 @@ export default function Footer() {
           <div>
 
             <h3 className="mb-6 text-lg font-bold text-white">
-              Get in Touch
+              {t("Footer.touch")}
             </h3>
 
             <div className="space-y-5">
@@ -151,7 +154,7 @@ export default function Footer() {
                   size={20}
                   className="text-violet-400"
                 />
-                Morocco
+                {t("Footer.country")}
               </div>
 
               <div className="flex items-center gap-3 text-sm text-gray-400">
@@ -159,14 +162,14 @@ export default function Footer() {
                   size={20}
                   className="text-violet-400"
                 />
-                Worldwide Services
+                {t("Contact.worldwide")}
               </div>
 
               <a
                 href="#contact"
                 className="inline-flex items-center gap-2 text-sm font-semibold text-violet-400 hover:text-white"
               >
-                Contact Us
+                {t("Navbar.contact")}
                 <ArrowUpRight size={18} />
               </a>
 
@@ -177,16 +180,20 @@ export default function Footer() {
         </div>
 
         {/* Copyright */}
+        <div className="flex flex-wrap justify-center gap-x-6 gap-y-3 pb-6 text-sm text-gray-300">
+          <Link href="/privacy" className="hover:underline">{t("Legal.privacy")}</Link>
+          <Link href="/terms" className="hover:underline">{t("Legal.terms")}</Link>
+        </div>
 
-        <div className="flex flex-col items-center justify-between gap-5 border-t border-white/10 py-7 md:flex-row">
+        <div className="flex flex-col items-center justify-between gap-5 text-center md:text-start border-t border-white/10 py-7 md:flex-row">
 
           <p className="text-center text-sm text-gray-500">
             © {new Date().getFullYear()} OUALI DIGITAL
-            SOLUTIONS. All rights reserved.
+            SOLUTIONS. {t("Footer.rights")}
           </p>
 
           <p className="text-sm text-gray-500">
-            Founded by{" "}
+            {t("Footer.founder")}{" "}
             <span className="text-violet-400">
               Lahcen Ouali
             </span>
@@ -194,7 +201,7 @@ export default function Footer() {
 
           <a
             href="#home"
-            aria-label="Back to top"
+            aria-label={t("Footer.top")}
             className="rounded-full border border-white/10 p-3 text-violet-400 transition hover:border-violet-500 hover:bg-violet-600 hover:text-white"
           >
             <ArrowUp size={22} />

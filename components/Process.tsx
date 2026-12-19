@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslations } from "next-intl";
 import { motion } from "motion/react";
 import {
   MessagesSquare,
@@ -12,55 +13,48 @@ const steps = [
   {
     number: "01",
     icon: MessagesSquare,
-    title: "Discovery",
-    description:
-      "We understand your business, ideas, goals and project requirements.",
+    title: "discovery",
   },
   {
     number: "02",
     icon: PenTool,
-    title: "Design",
-    description:
-      "We create a visual direction and design a solution for your needs.",
+    title: "design",
   },
   {
     number: "03",
     icon: Code2,
-    title: "Development",
-    description:
-      "We develop, test and refine your digital project.",
+    title: "development",
   },
   {
     number: "04",
     icon: Rocket,
-    title: "Launch",
-    description:
-      "We deliver your project and provide agreed support.",
+    title: "launch",
   },
 ];
 
 export default function Process() {
+  const t = useTranslations();
+
   return (
-    <section className="border-t border-white/5 bg-[#090B14] px-6 py-24 md:py-32">
+    <section className="border-t border-white/5 bg-[#090B14] px-4 py-16 sm:px-6 md:py-24 xl:py-32">
 
       <div className="mx-auto max-w-7xl">
 
         <div className="mb-16 text-center">
 
           <span className="text-sm font-semibold tracking-[0.3em] text-violet-400">
-            OUR PROCESS
+            {t("Process.badge")}
           </span>
 
-          <h2 className="mt-5 text-4xl font-bold text-white md:text-6xl">
-            From idea to
+          <h2 className="mt-5 text-[clamp(1.75rem,8vw,2.25rem)] font-bold text-white md:text-6xl">
+            {t("Process.heading")}{" "}
             <span className="text-violet-500">
-              {" "}launch.
+              {t("Process.highlight")}
             </span>
           </h2>
 
           <p className="mx-auto mt-6 max-w-2xl text-lg text-gray-400">
-            A clear and organized approach to building
-            your next digital project.
+            {t("Process.description")}
           </p>
 
         </div>
@@ -80,10 +74,10 @@ export default function Process() {
                   duration: 0.5,
                   delay: index * 0.15,
                 }}
-                className="relative rounded-3xl border border-white/10 bg-[#141724] p-8 transition hover:border-violet-500/50"
+                className="relative rounded-3xl border border-white/10 bg-[#141724] p-5 sm:p-8 transition hover:border-violet-500/50"
               >
 
-                <span className="absolute right-6 top-5 text-5xl font-bold text-white/5">
+                <span className="absolute end-6 top-5 text-5xl font-bold text-white/5">
                   {step.number}
                 </span>
 
@@ -92,11 +86,11 @@ export default function Process() {
                 </div>
 
                 <h3 className="text-2xl font-bold text-white">
-                  {step.title}
+                  {t("Process." + step.title)}
                 </h3>
 
                 <p className="mt-4 leading-relaxed text-gray-400">
-                  {step.description}
+                  {t("Process." + step.title + "Text")}
                 </p>
 
               </motion.article>

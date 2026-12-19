@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslations, useFormatter } from "next-intl";
 import { useState } from "react";
 import { motion } from "motion/react";
 import {
@@ -20,9 +21,8 @@ const currencies: Currency[] = [
 
 const plans = [
   {
-    name: "Starter",
+    name: "starter",
     icon: Zap,
-    description: "For individuals and small businesses.",
     prices: {
       MAD: 800,
       USD: 85,
@@ -30,17 +30,16 @@ const plans = [
     },
     popular: false,
     features: [
-      "Landing Page",
-      "Responsive Design",
-      "Basic SEO",
-      "Contact Section",
-      "2 Revisions",
+      "landing",
+      "responsive",
+      "seo",
+      "contact",
+      "revisions",
     ],
   },
   {
-    name: "Professional",
+    name: "professional",
     icon: Layers,
-    description: "For growing businesses.",
     prices: {
       MAD: 2500,
       USD: 265,
@@ -48,18 +47,17 @@ const plans = [
     },
     popular: true,
     features: [
-      "Up to 5 Pages",
-      "Custom UI Design",
-      "Advanced SEO Setup",
-      "Multilingual Support",
-      "Contact Form",
-      "30 Days Support",
+      "pages",
+      "ui",
+      "advanced",
+      "languages",
+      "form",
+      "month",
     ],
   },
   {
-    name: "Business",
+    name: "business",
     icon: Rocket,
-    description: "For advanced digital projects.",
     prices: {
       MAD: 5000,
       USD: 530,
@@ -67,24 +65,27 @@ const plans = [
     },
     popular: false,
     features: [
-      "Custom Web Application",
-      "Database Integration",
-      "Admin Dashboard",
-      "Authentication System",
-      "Custom Features",
-      "60 Days Support",
+      "application",
+      "database",
+      "dashboard",
+      "auth",
+      "features",
+      "months",
     ],
   },
 ];
 
 export default function Pricing() {
+  const t = useTranslations();
+  const format = useFormatter();
+
   const [currency, setCurrency] =
     useState<Currency>("MAD");
 
   return (
     <section
       id="pricing"
-      className="scroll-mt-28 border-t border-white/5 bg-[#0D101B] px-6 py-24 md:py-32"
+      className="scroll-mt-20 md:scroll-mt-28 border-t border-white/5 bg-[#0D101B] px-4 py-16 sm:px-6 md:py-24 xl:py-32"
     >
       <div className="mx-auto max-w-7xl">
 
@@ -93,19 +94,18 @@ export default function Pricing() {
         <div className="mb-12 text-center">
 
           <span className="text-sm font-semibold tracking-[0.3em] text-violet-400">
-            FLEXIBLE PRICING
+            {t("Pricing.badge")}
           </span>
 
-          <h2 className="mt-5 text-4xl font-bold text-white md:text-6xl">
-            Invest in your{" "}
+          <h2 className="mt-5 text-[clamp(1.75rem,8vw,2.25rem)] font-bold text-white md:text-6xl">
+            {t("Pricing.heading")}{" "}
             <span className="text-violet-500">
-              digital future.
+              {t("Pricing.highlight")}
             </span>
           </h2>
 
           <p className="mx-auto mt-6 max-w-2xl text-lg text-gray-400">
-            Flexible digital solutions designed
-            for different business needs.
+            {t("Pricing.description")}
           </p>
 
         </div>
@@ -122,7 +122,7 @@ export default function Pricing() {
                 type="button"
                 aria-pressed={currency === item}
                 onClick={() => setCurrency(item)}
-                className={`rounded-full px-6 py-3 text-sm font-semibold transition ${
+                className={`min-h-11 rounded-full px-4 py-3 sm:px-6 text-sm font-semibold transition ${
                   currency === item
                     ? "bg-violet-600 text-white"
                     : "text-gray-400 hover:text-white"
@@ -153,7 +153,7 @@ export default function Pricing() {
                   duration: 0.5,
                   delay: index * 0.1,
                 }}
-                className={`relative flex flex-col rounded-3xl border bg-[#141724] p-8 transition-all hover:-translate-y-2 ${
+                className={`relative flex flex-col rounded-3xl border bg-[#141724] p-5 sm:p-8 transition-all hover:-translate-y-2 ${
                   plan.popular
                     ? "border-violet-500 shadow-xl shadow-violet-500/10"
                     : "border-white/10 hover:border-violet-500/50"
@@ -162,7 +162,7 @@ export default function Pricing() {
 
                 {plan.popular && (
                   <div className="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-violet-600 px-5 py-2 text-xs font-bold text-white">
-                    RECOMMENDED
+                    {t("Pricing.recommended")}
                   </div>
                 )}
 
@@ -171,21 +171,21 @@ export default function Pricing() {
                 </div>
 
                 <h3 className="text-2xl font-bold text-white">
-                  {plan.name}
+                  {t("Pricing." + plan.name)}
                 </h3>
 
                 <p className="mt-3 text-sm leading-relaxed text-gray-400">
-                  {plan.description}
+                  {t("Pricing." + plan.name + "Text")}
                 </p>
 
                 <div className="my-8">
 
                   <p className="mb-2 text-sm text-gray-500">
-                    Starting from
+                    {t("Pricing.from")}
                   </p>
 
-                  <span className="text-5xl font-extrabold text-white">
-                    {plan.prices[currency].toLocaleString()}
+                  <span className="text-4xl font-extrabold sm:text-5xl text-white">
+                    {format.number(plan.prices[currency])}
                   </span>
 
                   <span className="ms-2 text-lg text-violet-400">
@@ -193,7 +193,7 @@ export default function Pricing() {
                   </span>
 
                   <p className="mt-3 text-xs text-gray-500">
-                    One-time project price
+                    {t("Pricing.once")}
                   </p>
 
                 </div>
@@ -211,7 +211,7 @@ export default function Pricing() {
                       />
 
                       <span className="text-sm text-gray-300">
-                        {feature}
+                        {t("Pricing." + feature)}
                       </span>
 
                     </div>
@@ -221,13 +221,13 @@ export default function Pricing() {
 
                 <a
                   href="#contact"
-                  className={`mt-auto flex items-center justify-center gap-3 rounded-full px-6 py-4 font-semibold transition ${
+                  className={`mt-auto flex items-center justify-center gap-2 rounded-full px-3 py-4 text-center sm:px-6 font-semibold transition ${
                     plan.popular
                       ? "bg-violet-600 text-white hover:bg-violet-500"
                       : "border border-white/20 text-white hover:border-violet-500 hover:bg-violet-500/10"
                   }`}
                 >
-                  Request a Quote
+                  {t("Contact.quote")}
                   <ArrowUpRight size={19} />
                 </a>
 
@@ -239,23 +239,21 @@ export default function Pricing() {
 
         {/* Custom projects */}
 
-        <div className="mt-14 rounded-3xl border border-violet-500/20 bg-violet-500/5 p-8 text-center md:p-12">
+        <div className="mt-14 rounded-3xl border border-violet-500/20 bg-violet-500/5 p-5 sm:p-8 text-center md:p-12">
 
           <h3 className="text-2xl font-bold text-white md:text-3xl">
-            Need something different?
+            {t("Pricing.custom")}
           </h3>
 
           <p className="mx-auto mt-4 max-w-2xl text-gray-400">
-            Graphic design, mobile applications,
-            custom software and other digital services
-            are available with personalized quotes.
+            {t("Pricing.extra")}
           </p>
 
           <a
             href="#contact"
             className="mt-7 inline-flex items-center gap-3 font-semibold text-violet-400 transition hover:text-white"
           >
-            Let's Discuss Your Project
+            {t("Services.button")}
             <ArrowUpRight size={20} />
           </a>
 

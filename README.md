@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ouali Digital Solutions
 
-## Getting Started
+## Before publishing
 
-First, run the development server:
+Set `SITE_URL` to the public HTTPS origin without a language or path, then rebuild.
+Production builds without this setting omit canonical URLs, social images and
+sitemap entries and use `noindex`. Development uses the local server address.
+Keep `RESEND_API_KEY`, `CONTACT_FROM_EMAIL` and `CONTACT_TO_EMAIL` in the hosting
+provider's server environment. Use a verified sending domain in production.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Review the controller identity, retention policy, hosting and email providers,
+international transfers and any applicable CNDP reference before launch.
+Each locale in `messages/` has a `Legal` section for the notices and consent text.
+
+## Local development
+
+Use Node.js 24 and npm. Run `npm ci`, then `npm run dev`. Open the address printed by Next.js.
+Keep secrets in an untracked `.env.local`. The example file contains names only.
+The Arabic font is downloaded at build time.
+
+## Production check
+
+Run these commands from the project root with the same SITE_URL for build and runtime.
+
+```sh
+npm ci
+npm run lint
+npm run build
+npm test
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Tests launch a temporary loopback server from the production build, disable mail delivery
+in the test process and check localized routes, metadata, images and contact validation.
+When SITE_URL is configured, expect 36 canonical URLs. Without it, expect zero.
+A contact response of 503 during these tests confirms mail is disabled.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Hosting
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Use a Next.js host with Node.js server support for /api/contact. A static-only export
+cannot run the contact handler. On Vercel, use the Next.js preset, repository root,
+npm ci and npm run build. Keep the output directory at the default. Set production
+variables in the host before building. Leave real mail credentials out of previews.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+After deploying, verify /robots.txt, /sitemap.xml, /share.png, /ar/privacy and /fr/terms
+at the live address. Check the canonical host and the language switcher.
+The contact rate limiter is per process. Configure host-level request limits
+for deployments with multiple instances. Test one message with permission before launch.

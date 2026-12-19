@@ -1,6 +1,6 @@
 "use client";
 
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useRouter, usePathname } from "../i18n/navigation";
 import { routing } from "../i18n/routing";
 import { Globe } from "lucide-react";
@@ -21,22 +21,24 @@ const languages = {
 };
 
 export default function LanguageSwitcher() {
+  const t = useTranslations("Footer");
   const locale = useLocale();
   const router = useRouter();
   const pathname = usePathname();
 
   return (
     <div className="flex items-center gap-3">
-      <Globe size={20} color="#A78BFA" />
+      <Globe className="hidden sm:block" size={20} color="#A78BFA" />
 
       <select
+        aria-label={t("language")}
         value={locale}
         onChange={(e) =>
           router.replace(pathname, {
             locale: e.target.value,
           })
         }
-        className="rounded-lg border border-white/20 bg-[#111827] px-4 py-3 text-white"
+        className="min-h-11 w-28 rounded-xl border border-white/20 bg-[#111827] px-2 text-base text-white sm:w-auto sm:px-4 sm:py-3"
       >
         {routing.locales.map((lang) => (
           <option key={lang} value={lang}>

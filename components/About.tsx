@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslations } from "next-intl";
 import { motion } from "motion/react";
 import {
   Target,
@@ -12,33 +13,31 @@ import {
 const values = [
   {
     icon: Lightbulb,
-    title: "Creativity",
-    description: "Original ideas and meaningful design.",
+    title: "creativity",
   },
   {
     icon: Target,
-    title: "Quality",
-    description: "Attention to detail in every project.",
+    title: "quality",
   },
   {
     icon: ShieldCheck,
-    title: "Trust",
-    description: "Transparent and reliable communication.",
+    title: "trust",
   },
   {
     icon: Globe2,
-    title: "Global Vision",
-    description: "Digital solutions beyond borders.",
+    title: "vision",
   },
 ];
 
 export default function About() {
+  const t = useTranslations();
+
   return (
     <section
       id="about"
-      className="scroll-mt-28 border-t border-white/5 bg-[#0D101B] px-6 py-24 md:py-32"
+      className="scroll-mt-20 md:scroll-mt-28 border-t border-white/5 bg-[#0D101B] px-4 py-16 sm:px-6 md:py-24 xl:py-32"
     >
-      <div className="mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-2">
+      <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-2 lg:gap-16">
 
         {/* Company presentation */}
 
@@ -49,35 +48,29 @@ export default function About() {
           transition={{ duration: 0.7 }}
         >
           <span className="text-sm font-semibold tracking-[0.3em] text-violet-400">
-            ABOUT US
+            {t("About.badge")}
           </span>
 
-          <h2 className="mt-6 text-4xl font-bold leading-tight text-white md:text-6xl">
-            Creativity meets
+          <h2 className="mt-6 text-[clamp(1.75rem,8vw,2.25rem)] font-bold leading-tight text-white md:text-6xl">
+            {t("About.heading")}
             <span className="block text-violet-500">
-              technology.
+              {t("About.highlight")}
             </span>
           </h2>
 
           <p className="mt-7 text-lg leading-relaxed text-gray-400">
-            Ouali Digital Solutions is an independent
-            digital agency project based in Morocco,
-            focused on graphic design, web development
-            and innovative digital solutions.
+            {t("About.intro")}
           </p>
 
           <p className="mt-5 leading-relaxed text-gray-400">
-            Our mission is to transform ideas into
-            meaningful digital experiences through
-            creativity, technology and continuous
-            innovation.
+            {t("About.mission")}
           </p>
 
           {/* Founder */}
 
-          <div className="mt-10 flex items-center gap-5 rounded-2xl border border-white/10 bg-white/5 p-6">
+          <div className="mt-10 flex items-center gap-3 rounded-2xl border border-white/10 bg-white/5 p-4 sm:gap-5 sm:p-6">
 
-            <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-violet-600 text-2xl font-bold text-white">
+            <div className="flex size-12 sm:size-16 shrink-0 items-center justify-center rounded-2xl bg-violet-600 text-2xl font-bold text-white">
               LO
             </div>
 
@@ -87,11 +80,11 @@ export default function About() {
               </h3>
 
               <p className="mt-1 text-sm text-violet-400">
-                Founder & Digital Creator
+                {t("About.founder")}
               </p>
 
               <p className="mt-2 text-sm text-gray-400">
-                Designer & Aspiring Full Stack Developer
+                {t("About.role")}
               </p>
             </div>
 
@@ -101,7 +94,7 @@ export default function About() {
             href="#contact"
             className="mt-8 inline-flex items-center gap-3 rounded-full bg-violet-600 px-7 py-4 font-semibold text-white transition hover:bg-violet-500"
           >
-            Work With Us
+            {t("About.work")}
             <ArrowUpRight size={20} />
           </a>
 
@@ -132,11 +125,11 @@ export default function About() {
                 </div>
 
                 <h3 className="text-xl font-bold text-white">
-                  {value.title}
+                  {t("About." + value.title)}
                 </h3>
 
                 <p className="mt-3 leading-relaxed text-gray-400">
-                  {value.description}
+                  {t("About." + value.title + "Text")}
                 </p>
 
               </motion.article>

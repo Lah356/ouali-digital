@@ -1,14 +1,11 @@
-import type { Metadata } from "next";
+import { Cairo } from "next/font/google";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "../../i18n/routing";
 import "../globals.css";
 
-export const metadata: Metadata = {
-  title: "ODS | Ouali Digital Solutions",
-  description: "Design. Develop. Innovate.",
-};
+const cairo = Cairo({ subsets: ["arabic"], preload: false });
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -32,9 +29,10 @@ export default async function LocaleLayout({
   return (
     <html
       lang={locale}
+      data-scroll-behavior="smooth"
       dir={locale === "ar" ? "rtl" : "ltr"}
     >
-      <body>
+      <body className={locale === "ar" ? cairo.className : undefined}>
         <NextIntlClientProvider>
           {children}
         </NextIntlClientProvider>

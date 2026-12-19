@@ -1,0 +1,10 @@
+.env*
+.git
+.next
+node_modules
+OualiStage001
+release
+*.tsbuildinfo
+*.log
+exec-*.png
+catproof.jpg

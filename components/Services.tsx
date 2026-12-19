@@ -28,7 +28,7 @@ export default function Services() {
   return (
     <section
       id="services"
-      className="scroll-mt-28 border-t border-white/5 bg-[#0D101B] px-6 py-24 md:py-32"
+      className="scroll-mt-20 md:scroll-mt-28 border-t border-white/5 bg-[#0D101B] px-4 py-16 sm:px-6 md:py-24 xl:py-32"
     >
       <div className="mx-auto max-w-7xl">
 
@@ -38,7 +38,7 @@ export default function Services() {
             {t("badge")}
           </span>
 
-          <h2 className="mt-5 text-4xl font-bold text-white md:text-6xl">
+          <h2 className="mt-5 text-[clamp(1.75rem,8vw,2.25rem)] font-bold text-white md:text-6xl">
             {t("heading")}{" "}
 
             <span className="text-violet-500">
@@ -67,7 +67,7 @@ export default function Services() {
                   duration: 0.5,
                   delay: index * 0.08,
                 }}
-                className="group relative flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-[#141724] p-8 transition-all duration-300 hover:-translate-y-2 hover:border-violet-500/50 hover:shadow-xl hover:shadow-violet-500/10"
+                className="group relative flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-[#141724] p-5 sm:p-8 transition-all duration-300 hover:-translate-y-2 hover:border-violet-500/50 hover:shadow-xl hover:shadow-violet-500/10"
               >
 
                 <div className="mb-8 flex items-center justify-between">

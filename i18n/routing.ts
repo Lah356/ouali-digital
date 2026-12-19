@@ -19,4 +19,6 @@ export const routing = defineRouting({
   defaultLocale: "en",
 
   localePrefix: "always",
+  // The page metadata provides canonical language links, including x-default.
+  alternateLinks: false,
 });

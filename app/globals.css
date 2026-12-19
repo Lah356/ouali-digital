@@ -12,6 +12,40 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-bottom: 5rem;
+  overflow-wrap: anywhere;
+}
+
+body:has(form:focus-within, [role="dialog"], nav button[aria-expanded="true"]) .whatsapp-link {
+  display: none;
+}
+
+@media (min-width: 64rem) {
+  footer {
+    padding-bottom: 4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+h2, h3 {
+  text-wrap: balance;
+}
+
+:lang(ar):is(h2, h3) {
+  line-height: 1.5;
+}
+
+html[lang="ar"] :is(span, div) {
+  letter-spacing: normal;
+}
+
+a svg, button svg {
+  flex-shrink: 0;
 }
 
 body {
